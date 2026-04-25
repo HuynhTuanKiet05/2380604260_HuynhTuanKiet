@@ -1,0 +1,227 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #787a7b;
+  font-family: Tahoma, Geneva, sans-serif;
+  font-size: 12px;
+}
+
+img {
+  border: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+p,
+h2,
+h3 {
+  margin: 0;
+  padding: 0;
+}
+
+.clear {
+  clear: both;
+}
+
+#wrapper {
+  width: 1000px;
+  margin: 0 auto;
+  padding-top: 6px;
+}
+
+#header {
+  width: 1000px;
+}
+
+.logo {
+  width: 140px;
+  float: left;
+}
+
+.menu {
+  float: right;
+  padding-top: 36px;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.menu ul li {
+  float: left;
+  margin-left: 34px;
+}
+
+.menu ul li a {
+  color: #8f97a2;
+  font-size: 15px;
+}
+
+.menu ul li a:hover {
+  color: #d23434;
+}
+
+#slider {
+  width: 1000px;
+  margin-top: 8px;
+}
+
+#slider img {
+  display: block;
+  width: 1000px;
+}
+
+#aside {
+  width: 220px;
+  float: left;
+  padding-top: 24px;
+}
+
+.thiet_ke_moi {
+  width: 220px;
+}
+
+.thiet_ke_moi + .thiet_ke_moi {
+  margin-top: 18px;
+}
+
+.thiet_ke_moi h2 {
+  padding-bottom: 6px;
+  border-bottom: 1px solid #d8d8d8;
+  color: #1a5eba;
+  font-size: 16px;
+}
+
+.thiet_ke_moi ul {
+  list-style: none;
+}
+
+.thiet_ke_moi ul li {
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.thiet_ke_moi ul li a {
+  display: block;
+  color: #787a7b;
+  line-height: 35px;
+}
+
+.thiet_ke_moi ul li a:hover {
+  color: #d23434;
+}
+
+#content {
+  width: 748px;
+  float: right;
+  padding-top: 24px;
+}
+
+.mau_thiet_ke_moi,
+.noi_that_cao_cap {
+  width: 748px;
+}
+
+.noi_that_cao_cap {
+  padding-top: 18px;
+}
+
+.san_pham,
+.sp_cao_cap {
+  width: 230px;
+  float: left;
+  margin-left: 29px;
+}
+
+.san_pham.first,
+.sp_cao_cap.first {
+  margin-left: 0;
+}
+
+.san_pham img,
+.sp_cao_cap img {
+  display: block;
+  width: 221px;
+  height: auto;
+  margin-bottom: 8px;
+}
+
+.san_pham h3 {
+  color: #222222;
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.san_pham p {
+  color: #787a7b;
+  font-size: 12px;
+  line-height: 24px;
+}
+
+.sp_cao_cap {
+  margin-bottom: 18px;
+}
+
+.sp_cao_cap h3 {
+  color: #d23434;
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.sp_cao_cap p {
+  color: #787a7b;
+  font-size: 12px;
+  font-family: Tahoma, Geneva, sans-serif;
+  line-height: 24px;
+}
+
+.sp_cao_cap a {
+  color: #fff;
+  background-color: #d23434;
+  padding: 0 15px;
+  float: right;
+  line-height: 30px;
+  margin-top: 10px;
+}
+
+.sp_cao_cap a:hover {
+  background-color: #b92727;
+}
+
+#footer {
+  width: 1000px;
+  margin-top: 16px;
+  background-color: #343739;
+}
+
+.dia_chi {
+  width: 420px;
+  float: left;
+}
+
+.dia_chi p {
+  padding-top: 5px;
+  padding-left: 10px;
+  color: #ffffff;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+.icon {
+  float: right;
+  padding: 6px 10px 6px 0;
+}
+
+.icon a {
+  float: left;
+  margin-left: 18px;
+}
+
+.icon img {
+  display: block;
+  width: 59px;
+  height: 59px;
+}
